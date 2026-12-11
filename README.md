@@ -1,92 +1,72 @@
 <p align="center">
-  <img src="assets/harbormaster.png" width="112" height="112" alt="Het vuurtorentje van HarborMaster">
+  <img src="assets/harbormaster.png" width="112" height="112" alt="HarborMaster lighthouse">
 </p>
 
 <h1 align="center">HarborMaster</h1>
 
 <p align="center">
-  Je lokale websites in WSL aan en uit vanuit de taakbalk van Windows.<br>
-  Een app van <b>KA Development</b>.
+  Switch your local WSL websites on and off from the Windows taskbar.<br>
+  An app by <b>KA Development</b>.
 </p>
 
 <p align="center">
-  <a href="https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest"><b>⬇ Download de nieuwste versie voor Windows</b></a>
+  <a href="https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest"><b>⬇ Download the latest version for Windows</b></a>
   &nbsp;·&nbsp;
-  <a href="#english">English</a>
+  <a href="README.nl.md">Nederlands</a>
 </p>
 
 ---
 
-## Wat is HarborMaster?
+## What is HarborMaster?
 
-HarborMaster is een kleine app voor Windows voor iedereen die websites maakt. Je websites draaien in Linux (WSL) op je eigen computer, net als later op een echte server. HarborMaster zet ze met één klik aan of uit, met alles wat ze nodig hebben, en zet weer uit wat niemand gebruikt.
+HarborMaster is a small Windows app for anyone who builds websites. Your sites run in Linux (WSL) on your own computer, just like they will on a real server later. HarborMaster switches them on or off with one click, together with everything they need, and switches off what nobody is using.
 
-Heb je nog niets? Dan zet HarborMaster alles voor je klaar: WSL, Ubuntu, een webserver met PHP, Composer, Node.js, Git en een database, en een map **Mijn websites** op je bureaublad. Elke map daarin is meteen een site op `http://naam.localhost`.
+Starting from scratch? HarborMaster sets everything up for you: WSL, Ubuntu, a web server with PHP, Composer, Node.js, Git and a database, and a **My websites** folder on your desktop. Every folder in it is instantly a site at `http://name.localhost`.
 
-## Wat heb je nodig
+## What you need
 
-- Windows 11, of Windows 10 vanaf versie 21H2, met een Intel- of AMD-processor (64-bit)
-- Ongeveer 15 GB vrije ruimte
-- Een beheerdersaccount, één keer, als WSL nog niet op je computer staat
-- Internet tijdens de installatie
+- Windows 11, or Windows 10 version 21H2 or newer, on an Intel or AMD (64-bit) processor
+- About 15 GB of free space
+- An administrator account, once, if WSL isn't on your computer yet
+- An internet connection during setup
 
-## Installeren
+## Installing
 
-1. Open de [nieuwste versie](https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest) en download **`HarborMaster_<versie>_x64-setup.exe`** onder *Assets*.
-2. Start het bestand. Kies je taal en lees de voorwaarden.
-3. Ziet Windows SmartScreen het als onbekend programma? Dat klopt: HarborMaster heeft nog geen betaalde digitale handtekening. Klik op **Meer informatie** en daarna op **Toch uitvoeren**.
-4. HarborMaster installeert alleen voor jouw gebruiker; daarvoor zijn geen beheerdersrechten nodig.
-5. Open HarborMaster. Heb je nog geen WSL, kies dan **Ja, zet alles voor me klaar**. HarborMaster legt eerst uit wat er gebeurt en vraagt jouw toestemming. Daarna vraagt Windows één keer om beheerdersrechten, met HarborMaster als programmanaam. Klik daar op **Ja**. Misschien moet Windows daarna opnieuw opstarten; HarborMaster gaat dan vanzelf verder.
+1. Open the [latest version](https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest) and download **`HarborMaster_<version>_x64-setup.exe`** under *Assets*.
+2. Run it. Choose your language and read the terms.
+3. Does Windows SmartScreen call it an unrecognised app? That's expected: HarborMaster doesn't have a paid digital signature yet. Click **More info**, then **Run anyway**.
+4. HarborMaster installs for your user only; this needs no administrator rights.
+5. Open HarborMaster. No WSL yet? Choose **Yes, set everything up for me**. HarborMaster first explains what will happen and asks for your permission. Then Windows asks once for administrator rights, showing HarborMaster as the program name. Click **Yes** there. Windows may need to restart; HarborMaster then carries on by itself.
 
-De hele installatie duurt ongeveer 10 tot 20 minuten, afhankelijk van je internet.
+The whole setup takes about 10 to 20 minutes, depending on your internet speed.
 
-## Bijwerken
+## Updating
 
-HarborMaster kijkt bij het opstarten en daarna één keer per dag of er een nieuwe versie is. Staat er een klaar, dan zie je in de app **Nu bijwerken**. De app installeert een update alleen als de digitale handtekening van KA Development klopt, en je instellingen, sites en Ubuntu blijven gewoon staan.
+HarborMaster checks for a new version at startup and once a day after that. When one is ready, you'll see **Update now** in the app. An update is only installed when KA Development's digital signature checks out, and your settings, sites and Ubuntu stay exactly where they are.
 
-Liever met de hand? Download de nieuwe installer hierboven en installeer hem over de oude heen. Ook dan blijft alles staan.
+Prefer doing it by hand? Download the new installer above and install it over the old one. Everything stays in place then too.
 
-## Is het bestand echt?
+## Is the file genuine?
 
-Bij elke versie staat een bestand `SHA256SUMS.txt`. Vergelijk het controlegetal in PowerShell:
+Every release includes a `SHA256SUMS.txt` file. Compare the checksum in PowerShell:
 
 ```powershell
-Get-FileHash .\HarborMaster_<versie>_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\HarborMaster_<version>_x64-setup.exe -Algorithm SHA256
 ```
 
-## Privacy en veiligheid
+## Privacy and security
 
-- Geen account, geen telemetrie, geen advertenties. HarborMaster stuurt niets over jou of je sites naar KA Development of anderen.
-- Alleen voor updates haalt de app één klein bestand op van deze pagina (uit te zetten in Instellingen). Bij de begeleide installatie komt software rechtstreeks van Microsoft, Ubuntu, nodejs.org en getcomposer.org.
-- Beheerdersrechten alleen na jouw klik en via de gewone vraag van Windows. HarborMaster zet je virusscanner nooit uit en maakt er geen uitzonderingen in.
-- Een veiligheidsprobleem gevonden? Zie [SECURITY.md](SECURITY.md).
+- No account, no telemetry, no ads. HarborMaster sends nothing about you or your sites to KA Development or anyone else.
+- The only thing the app fetches by itself is one small update file from this page (you can turn this off in Settings). During guided setup, software comes straight from Microsoft, Ubuntu, nodejs.org and getcomposer.org.
+- Administrator rights only after your click, through the normal Windows prompt. HarborMaster never turns off your antivirus and never adds exclusions to it.
+- Found a security problem? See [SECURITY.md](SECURITY.md).
 
 ## Website
 
-De website van HarborMaster, met het updatelogboek en de community, komt binnenkort online. Tot die tijd vind je alles hier.
+The HarborMaster website, with the update log and the community, is coming online soon. Until then, everything is right here.
 
-## Over deze pagina
+## About this page
 
-Deze pagina bevat alleen de installers en de updatebestanden van HarborMaster. De app is gemaakt en wordt onderhouden door **KA Development**.
-
-© 2026 KA Development. Alle rechten voorbehouden. Gratis te gebruiken volgens de voorwaarden die je bij de installatie leest.
-
----
-
-<a id="english"></a>
-
-## English
-
-HarborMaster is a small Windows app for people who build websites. Your sites run in Linux (WSL) on your own computer, just like on a real server later. HarborMaster switches them on or off with one click, with everything they need, and switches off what nobody uses. Don't have WSL yet? HarborMaster sets everything up for you: WSL, Ubuntu, a web server with PHP, Composer, Node.js, Git and a database, and a **My websites** folder on your desktop. A product of **KA Development**.
-
-**Requirements:** Windows 11 or Windows 10 21H2 or newer on an Intel or AMD (64-bit) processor, about 15 GB of free space, an administrator account once if WSL isn't installed yet, and internet during setup.
-
-**Installing:** open the [latest version](https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest), download **`HarborMaster_<version>_x64-setup.exe`** under *Assets* and run it. If SmartScreen calls it an unrecognised app, that's right: HarborMaster doesn't have a paid digital signature yet. Click **More info**, then **Run anyway**. It installs for your user only. When HarborMaster sets up WSL, it first explains what happens and asks for your permission; then Windows asks once for administrator rights, with HarborMaster as the program name.
-
-**Updating:** HarborMaster checks at startup and once a day for a new version and shows **Update now** when one is ready. Updates are only installed when KA Development's digital signature checks out, and your settings, sites and Ubuntu stay in place. You can also install a newer installer over the old one by hand.
-
-**Verify:** each release has a `SHA256SUMS.txt`; compare with `Get-FileHash .\HarborMaster_<version>_x64-setup.exe -Algorithm SHA256`.
-
-**Privacy:** no account, no telemetry, no ads. The only connection the app makes by itself is the update check (one small file from this page; you can turn it off). Found a security problem? See [SECURITY.md](SECURITY.md).
+This page only holds the HarborMaster installers and update files. The app is made and maintained by **KA Development**.
 
 © 2026 KA Development. All rights reserved. Free to use under the terms shown during installation.
