@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest"><b>⬇ Download de nieuwste versie voor Windows</b></a>
+  <a href="https://github.com/KA-Development-NL/harbormaster-releases/releases/latest"><b>⬇ Download de nieuwste versie voor Windows</b></a>
   &nbsp;·&nbsp;
   <a href="README.md">English</a>
 </p>
@@ -32,9 +32,10 @@ Heb je nog niets? Dan zet HarborMaster alles voor je klaar: WSL, Ubuntu, een web
 
 ## Installeren
 
-1. Open de [nieuwste versie](https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest) en download **`HarborMaster_<versie>_x64-setup.exe`** onder *Assets*.
+1. Open de [nieuwste versie](https://github.com/KA-Development-NL/harbormaster-releases/releases/latest) en download **`HarborMaster_<versie>_x64-setup.exe`** onder *Assets*.
 2. Start het bestand. Kies je taal en lees de voorwaarden.
 3. Ziet Windows SmartScreen het als onbekend programma? Dat klopt: HarborMaster heeft nog geen betaalde digitale handtekening. Klik op **Meer informatie** en daarna op **Toch uitvoeren**.
+   Staat op Windows 11 **Slim app-beheer** (Smart App Control) aan (Windows-beveiliging > App- en browserbeheer), dan blokkeert Windows apps zonder die betaalde handtekening, en daar is geen omweg voor. Op de meeste computers staat het uit of in de evaluatiemodus; dan werkt HarborMaster gewoon.
 4. HarborMaster installeert alleen voor jouw gebruiker; daarvoor zijn geen beheerdersrechten nodig.
 5. Open HarborMaster. Heb je nog geen WSL, kies dan **Ja, zet alles voor me klaar**. HarborMaster legt eerst uit wat er gebeurt en vraagt jouw toestemming. Daarna vraagt Windows één keer om beheerdersrechten, met HarborMaster als programmanaam. Klik daar op **Ja**. Misschien moet Windows daarna opnieuw opstarten; HarborMaster gaat dan vanzelf verder.
 

@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest"><b>⬇ Download the latest version for Windows</b></a>
+  <a href="https://github.com/KA-Development-NL/harbormaster-releases/releases/latest"><b>⬇ Download the latest version for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="README.nl.md">Nederlands</a>
 </p>
@@ -32,9 +32,10 @@ Starting from scratch? HarborMaster sets everything up for you: WSL, Ubuntu, a w
 
 ## Installing
 
-1. Open the [latest version](https://github.com/KelvinAarssen36/harbormaster-releases/releases/latest) and download **`HarborMaster_<version>_x64-setup.exe`** under *Assets*.
+1. Open the [latest version](https://github.com/KA-Development-NL/harbormaster-releases/releases/latest) and download **`HarborMaster_<version>_x64-setup.exe`** under *Assets*.
 2. Run it. Choose your language and read the terms.
 3. Does Windows SmartScreen call it an unrecognised app? That's expected: HarborMaster doesn't have a paid digital signature yet. Click **More info**, then **Run anyway**.
+   Windows 11 with **Smart App Control** switched on (Windows Security > App & browser control) blocks apps without that paid signature, with no way around it. On most computers it's off or in evaluation mode, and then HarborMaster runs normally.
 4. HarborMaster installs for your user only; this needs no administrator rights.
 5. Open HarborMaster. No WSL yet? Choose **Yes, set everything up for me**. HarborMaster first explains what will happen and asks for your permission. Then Windows asks once for administrator rights, showing HarborMaster as the program name. Click **Yes** there. Windows may need to restart; HarborMaster then carries on by itself.
 
