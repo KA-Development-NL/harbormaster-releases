@@ -21,7 +21,7 @@
 
 HarborMaster is een kleine app voor Windows voor iedereen die websites maakt. Je websites draaien in Linux (WSL) op je eigen computer, net als later op een echte server. HarborMaster zet ze met één klik aan of uit, met alles wat ze nodig hebben, en zet weer uit wat niemand gebruikt.
 
-Heb je nog niets? Dan zet HarborMaster alles voor je klaar: WSL, Ubuntu, een webserver met PHP, Composer, Node.js, Git en een database, en een map **Mijn websites** op je bureaublad. Elke map daarin is meteen een site op `http://naam.localhost`.
+Heb je nog niets? Dan zet HarborMaster alles voor je klaar: WSL, Ubuntu, een webserver met PHP, Composer, Node.js, Git, een database en Mailpit (dat de mail van je sites opvangt), en een map **Mijn websites** op je bureaublad. Elke map daarin is meteen een site op `http://naam.localhost`. Heb je al Ubuntu, maar nog geen webserver? Dan zet HarborMaster er alleen de webserver in.
 
 ## Wat heb je nodig
 
@@ -58,7 +58,7 @@ Get-FileHash .\HarborMaster_<versie>_x64-setup.exe -Algorithm SHA256
 ## Privacy en veiligheid
 
 - Geen account, geen telemetrie, geen advertenties. HarborMaster stuurt niets over jou of je sites naar KA Development of anderen.
-- Alleen voor updates haalt de app één klein bestand op van deze pagina (uit te zetten in Instellingen). Bij de begeleide installatie komt software rechtstreeks van Microsoft, Ubuntu, nodejs.org en getcomposer.org.
+- Alleen voor updates haalt de app één klein bestand op van deze pagina (uit te zetten in Instellingen). Bij de begeleide installatie komt software rechtstreeks van Microsoft, Ubuntu, nodejs.org, getcomposer.org en (Mailpit) GitHub, steeds gecontroleerd met de officiële handtekening of controlesom.
 - Beheerdersrechten alleen na jouw klik en via de gewone vraag van Windows. HarborMaster zet je virusscanner nooit uit en maakt er geen uitzonderingen in.
 - Een veiligheidsprobleem gevonden? Zie [SECURITY.md](SECURITY.md).
 

@@ -21,7 +21,7 @@
 
 HarborMaster is a small Windows app for anyone who builds websites. Your sites run in Linux (WSL) on your own computer, just like they will on a real server later. HarborMaster switches them on or off with one click, together with everything they need, and switches off what nobody is using.
 
-Starting from scratch? HarborMaster sets everything up for you: WSL, Ubuntu, a web server with PHP, Composer, Node.js, Git and a database, and a **My websites** folder on your desktop. Every folder in it is instantly a site at `http://name.localhost`.
+Starting from scratch? HarborMaster sets everything up for you: WSL, Ubuntu, a web server with PHP, Composer, Node.js, Git, a database and Mailpit (which catches the mail your sites send), and a **My websites** folder on your desktop. Every folder in it is instantly a site at `http://name.localhost`. Already have Ubuntu but no web server? Then HarborMaster adds just the web server.
 
 ## What you need
 
@@ -58,7 +58,7 @@ Get-FileHash .\HarborMaster_<version>_x64-setup.exe -Algorithm SHA256
 ## Privacy and security
 
 - No account, no telemetry, no ads. HarborMaster sends nothing about you or your sites to KA Development or anyone else.
-- The only thing the app fetches by itself is one small update file from this page (you can turn this off in Settings). During guided setup, software comes straight from Microsoft, Ubuntu, nodejs.org and getcomposer.org.
+- The only thing the app fetches by itself is one small update file from this page (you can turn this off in Settings). During guided setup, software comes straight from Microsoft, Ubuntu, nodejs.org, getcomposer.org and (Mailpit) GitHub, each checked against its official signature or checksum.
 - Administrator rights only after your click, through the normal Windows prompt. HarborMaster never turns off your antivirus and never adds exclusions to it.
 - Found a security problem? See [SECURITY.md](SECURITY.md).
 
