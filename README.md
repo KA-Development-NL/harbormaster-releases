@@ -23,6 +23,8 @@ HarborMaster is a small Windows app for anyone who builds websites. Your sites r
 
 Starting from scratch? HarborMaster sets everything up for you: WSL, Ubuntu, a web server with PHP, Composer, Node.js, Git, a database and Mailpit (which catches the mail your sites send), and a **My websites** folder on your desktop. Every folder in it is instantly a site at `http://name.localhost`. Already have Ubuntu but no web server? Then HarborMaster adds just the web server.
 
+Want to work on an existing project? Click **Add a site → Get from GitHub** and paste its link: HarborMaster downloads it and gets it ready (Composer, npm, `.env`, key, database). **Make a new site** starts an empty HTML or PHP site, a Laravel project or an Astro site. If a site won't start, HarborMaster says what's missing, with a **Fix it** button. **Update web server** checks before and after whether your sites still work, and can roll back if one breaks.
+
 ## What you need
 
 - Windows 11, or Windows 10 version 21H2 or newer, on an Intel or AMD (64-bit) processor
@@ -59,6 +61,7 @@ Get-FileHash .\HarborMaster_<version>_x64-setup.exe -Algorithm SHA256
 
 - No account, no telemetry, no ads. HarborMaster sends nothing about you or your sites to KA Development or anyone else.
 - The only thing the app fetches by itself is one small update file from this page (you can turn this off in Settings). During guided setup, software comes straight from Microsoft, Ubuntu, nodejs.org, getcomposer.org and (Mailpit) GitHub, each checked against its official signature or checksum.
+- When you make a site or get one from GitHub, the downloads come from the source you choose (the git link, Composer and npm). HarborMaster never shows or stores what's in your `.env`.
 - Administrator rights only after your click, through the normal Windows prompt. HarborMaster never turns off your antivirus and never adds exclusions to it.
 - Found a security problem? See [SECURITY.md](SECURITY.md).
 

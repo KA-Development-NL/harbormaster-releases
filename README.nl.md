@@ -23,6 +23,8 @@ HarborMaster is een kleine app voor Windows voor iedereen die websites maakt. Je
 
 Heb je nog niets? Dan zet HarborMaster alles voor je klaar: WSL, Ubuntu, een webserver met PHP, Composer, Node.js, Git, een database en Mailpit (dat de mail van je sites opvangt), en een map **Mijn websites** op je bureaublad. Elke map daarin is meteen een site op `http://naam.localhost`. Heb je al Ubuntu, maar nog geen webserver? Dan zet HarborMaster er alleen de webserver in.
 
+Wil je aan een bestaand project werken? Klik op **Site toevoegen → Ophalen van GitHub** en plak de link: HarborMaster haalt het op en maakt het klaar (Composer, npm, `.env`, sleutel, database). Met **Nieuwe site maken** begin je een lege HTML- of PHP-site, een Laravel-project of een Astro-site. Start een site niet, dan zegt HarborMaster wat er mist, met een knop **Oplossen**. **Webserver bijwerken** kijkt voor en na of je sites het nog doen, en kan terugzetten als er een stukgaat.
+
 ## Wat heb je nodig
 
 - Windows 11, of Windows 10 vanaf versie 21H2, met een Intel- of AMD-processor (64-bit)
@@ -59,6 +61,7 @@ Get-FileHash .\HarborMaster_<versie>_x64-setup.exe -Algorithm SHA256
 
 - Geen account, geen telemetrie, geen advertenties. HarborMaster stuurt niets over jou of je sites naar KA Development of anderen.
 - Alleen voor updates haalt de app één klein bestand op van deze pagina (uit te zetten in Instellingen). Bij de begeleide installatie komt software rechtstreeks van Microsoft, Ubuntu, nodejs.org, getcomposer.org en (Mailpit) GitHub, steeds gecontroleerd met de officiële handtekening of controlesom.
+- Maak je een site of haal je er een op van GitHub, dan komen de downloads van de bron die jij kiest (de git-link, Composer en npm). HarborMaster toont of bewaart nooit wat er in je `.env` staat.
 - Beheerdersrechten alleen na jouw klik en via de gewone vraag van Windows. HarborMaster zet je virusscanner nooit uit en maakt er geen uitzonderingen in.
 - Een veiligheidsprobleem gevonden? Zie [SECURITY.md](SECURITY.md).
 
