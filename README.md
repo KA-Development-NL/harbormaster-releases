@@ -25,6 +25,8 @@ Starting from scratch? HarborMaster sets everything up for you: WSL, Ubuntu, a w
 
 Want to work on an existing project? Click **Add a site → Get from GitHub** and paste its link: HarborMaster downloads it and gets it ready (Composer, npm, `.env`, key, database). **Make a new site** starts an empty HTML or PHP site, a Laravel project or an Astro site. If a site won't start, HarborMaster says what's missing, with a **Fix it** button. **Update web server** checks before and after whether your sites still work, and can roll back if one breaks.
 
+Read the mail your sites send in the **Inbox**, with images from your own sites shown right away (images from the internet only when you click **Load anyway**). **Databases** lets you look inside your sites' databases (SQLite, MySQL, MariaDB, PostgreSQL): tables, rows, search, structure and export to Excel. It only reads, and only databases on your own computer.
+
 ## What you need
 
 - Windows 11, or Windows 10 version 21H2 or newer, on an Intel or AMD (64-bit) processor

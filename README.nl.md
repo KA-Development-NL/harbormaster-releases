@@ -25,6 +25,8 @@ Heb je nog niets? Dan zet HarborMaster alles voor je klaar: WSL, Ubuntu, een web
 
 Wil je aan een bestaand project werken? Klik op **Site toevoegen → Ophalen van GitHub** en plak de link: HarborMaster haalt het op en maakt het klaar (Composer, npm, `.env`, sleutel, database). Met **Nieuwe site maken** begin je een lege HTML- of PHP-site, een Laravel-project of een Astro-site. Start een site niet, dan zegt HarborMaster wat er mist, met een knop **Oplossen**. **Webserver bijwerken** kijkt voor en na of je sites het nog doen, en kan terugzetten als er een stukgaat.
 
+De mail van je sites lees je in het **Postvak**, met plaatjes van je eigen sites meteen erbij (plaatjes van internet pas als je op **Toch laden** klikt). Met **Databases** kijk je in de database van je sites (SQLite, MySQL, MariaDB, PostgreSQL): tabellen, rijen, zoeken, de structuur en exporteren naar Excel. HarborMaster kijkt alleen, en alleen in databases op je eigen computer.
+
 ## Wat heb je nodig
 
 - Windows 11, of Windows 10 vanaf versie 21H2, met een Intel- of AMD-processor (64-bit)
