@@ -27,6 +27,8 @@ Want to work on an existing project? Click **Add a site → Get from GitHub** an
 
 Read the mail your sites send in the **Inbox**, with images from your own sites shown right away (images from the internet only when you click **Load anyway**). **Databases** lets you look inside your sites' databases (SQLite, MySQL, MariaDB, PostgreSQL): tables, rows, search, structure and export to Excel. It only reads, and only databases on your own computer.
 
+Is an AI agent working for you (Claude Code, Codex, Gemini CLI and more)? **Autopilot (AI)** keeps your laptop awake while an agent works (or for a time you choose, without touching your power settings), shows which chats are busy or waiting for you and what they're running, takes you to the right terminal tab in one click, lets you pick up earlier chats, and safely stops dev servers that kept running after their terminal was gone.
+
 ## What you need
 
 - Windows 11, or Windows 10 version 21H2 or newer, on an Intel or AMD (64-bit) processor
@@ -65,6 +67,7 @@ Get-FileHash .\HarborMaster_<version>_x64-setup.exe -Algorithm SHA256
 - The only thing the app fetches by itself is one small update file from this page (you can turn this off in Settings). During guided setup, software comes straight from Microsoft, Ubuntu, nodejs.org, getcomposer.org and (Mailpit) GitHub, each checked against its official signature or checksum.
 - When you make a site or get one from GitHub, the downloads come from the source you choose (the git link, Composer and npm). HarborMaster never shows or stores what's in your `.env`.
 - Administrator rights only after your click, through the normal Windows prompt. HarborMaster never turns off your antivirus and never adds exclusions to it.
+- **Autopilot (AI)** only reads what the agents keep themselves (chat name and status), never keys or logins, and stops a process only after you confirm and only if it's yours and belongs to nothing anymore.
 - Found a security problem? See [SECURITY.md](SECURITY.md).
 
 ## Website

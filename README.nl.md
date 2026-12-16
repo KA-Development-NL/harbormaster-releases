@@ -27,6 +27,8 @@ Wil je aan een bestaand project werken? Klik op **Site toevoegen → Ophalen van
 
 De mail van je sites lees je in het **Postvak**, met plaatjes van je eigen sites meteen erbij (plaatjes van internet pas als je op **Toch laden** klikt). Met **Databases** kijk je in de database van je sites (SQLite, MySQL, MariaDB, PostgreSQL): tabellen, rijen, zoeken, de structuur en exporteren naar Excel. HarborMaster kijkt alleen, en alleen in databases op je eigen computer.
 
+Werkt er een AI-agent voor je (Claude Code, Codex, Gemini CLI en meer)? **Autopiloot (AI)** houdt je laptop wakker zolang een agent werkt (of een tijd die jij kiest, zonder je energie-instellingen aan te passen), laat zien welke chats bezig zijn of op je wachten en wat ze laten draaien, brengt je met één klik naar het juiste terminaltabblad, laat je verdergaan met eerdere chats, en stopt veilig dev-servers die bleven draaien nadat hun terminal weg was.
+
 ## Wat heb je nodig
 
 - Windows 11, of Windows 10 vanaf versie 21H2, met een Intel- of AMD-processor (64-bit)
@@ -65,6 +67,7 @@ Get-FileHash .\HarborMaster_<versie>_x64-setup.exe -Algorithm SHA256
 - Alleen voor updates haalt de app één klein bestand op van deze pagina (uit te zetten in Instellingen). Bij de begeleide installatie komt software rechtstreeks van Microsoft, Ubuntu, nodejs.org, getcomposer.org en (Mailpit) GitHub, steeds gecontroleerd met de officiële handtekening of controlesom.
 - Maak je een site of haal je er een op van GitHub, dan komen de downloads van de bron die jij kiest (de git-link, Composer en npm). HarborMaster toont of bewaart nooit wat er in je `.env` staat.
 - Beheerdersrechten alleen na jouw klik en via de gewone vraag van Windows. HarborMaster zet je virusscanner nooit uit en maakt er geen uitzonderingen in.
+- **Autopiloot (AI)** leest alleen wat de agents zelf bijhouden (chatnaam en status), nooit sleutels of inloggegevens, en stopt een proces alleen na jouw bevestiging en alleen als het van jou is en nergens meer bij hoort.
 - Een veiligheidsprobleem gevonden? Zie [SECURITY.md](SECURITY.md).
 
 ## Website
