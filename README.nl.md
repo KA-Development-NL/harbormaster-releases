@@ -27,7 +27,7 @@ Wil je aan een bestaand project werken? Klik op **Site toevoegen → Ophalen van
 
 De mail van je sites lees je in het **Postvak**, met plaatjes van je eigen sites meteen erbij (plaatjes van internet pas als je op **Toch laden** klikt). Met **Databases** kijk je in de database van je sites (SQLite, MySQL, MariaDB, PostgreSQL): tabellen, rijen, zoeken, de structuur en exporteren naar Excel. HarborMaster kijkt alleen, en alleen in databases op je eigen computer.
 
-Werkt er een AI-agent voor je (Claude Code, Codex, Gemini CLI en meer)? **Autopiloot (AI)** houdt je laptop wakker zolang een agent werkt (of een tijd die jij kiest, zonder je energie-instellingen aan te passen, met een koffiemok in de taakbalk zolang het aanstaat), laat zien welke chats bezig zijn of op je wachten en wat ze laten draaien, brengt je met één klik naar het juiste terminaltabblad, laat je zoeken in eerdere chats en ermee verdergaan, en stopt veilig dev-servers die bleven draaien nadat hun terminal weg was.
+Werkt er een AI-agent voor je (Claude Code, Codex, Gemini CLI en meer)? **Autopiloot (AI)** houdt je laptop wakker zolang een agent werkt (of een tijd die jij kiest, zonder je energie-instellingen aan te passen, met een koffiemok in de taakbalk in de stijl die jij kiest, of alleen een stipje op het vuurtorentje, zolang het aanstaat), laat zien welke chats bezig zijn of op je wachten en wat ze laten draaien, brengt je met één klik naar het juiste terminaltabblad, laat je zoeken in eerdere chats en ermee verdergaan, en stopt veilig dev-servers die bleven draaien nadat hun terminal weg was.
 
 ## Wat heb je nodig
 
