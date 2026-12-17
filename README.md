@@ -27,7 +27,7 @@ Want to work on an existing project? Click **Add a site → Get from GitHub** an
 
 Read the mail your sites send in the **Inbox**, with images from your own sites shown right away (images from the internet only when you click **Load anyway**). **Databases** lets you look inside your sites' databases (SQLite, MySQL, MariaDB, PostgreSQL): tables, rows, search, structure and export to Excel. It only reads, and only databases on your own computer.
 
-Is an AI agent working for you (Claude Code, Codex, Gemini CLI and more)? **Autopilot (AI)** keeps your laptop awake while an agent works (or for a time you choose, without touching your power settings), shows which chats are busy or waiting for you and what they're running, takes you to the right terminal tab in one click, lets you pick up earlier chats, and safely stops dev servers that kept running after their terminal was gone.
+Is an AI agent working for you (Claude Code, Codex, Gemini CLI and more)? **Autopilot (AI)** keeps your laptop awake while an agent works (or for a time you choose, without touching your power settings, with a coffee mug in the taskbar while it's on), shows which chats are busy or waiting for you and what they're running, takes you to the right terminal tab in one click, lets you search and pick up earlier chats, and safely stops dev servers that kept running after their terminal was gone.
 
 ## What you need
 
